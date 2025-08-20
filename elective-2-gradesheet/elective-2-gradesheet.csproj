@@ -8,6 +8,13 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Remove="wwwroot\js\view\**" />
+    <Content Remove="wwwroot\js\view\**" />
+    <EmbeddedResource Remove="wwwroot\js\view\**" />
+    <None Remove="wwwroot\js\view\**" />
+  </ItemGroup>
+
+  <ItemGroup>
     <PackageReference Include="CsvHelper" Version="33.1.0" />
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.19" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.19">
@@ -24,6 +31,7 @@
   <ItemGroup>
     <Folder Include="Template CSV\" />
     <Folder Include="SQL Scripts\" />
+    <Folder Include="wwwroot\js\views\" />
   </ItemGroup>
 
 </Project>
